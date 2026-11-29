@@ -1,0 +1,72 @@
+{
+  "name": "Email",
+  "category": "Mail & communication",
+  "headline": "Your inbox, on your computer.",
+  "description": "Read, search and organize downloaded email from a desktop client that keeps its local store on disk. Connect an IMAP account to synchronize your messages.",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    [
+      "Read offline",
+      "Downloaded messages and attachments remain in the local data directory so you can browse without a connection."
+    ],
+    [
+      "An organized inbox",
+      "Work with folders, threads, search and message state in an Electron and React interface."
+    ],
+    [
+      "Local mail storage",
+      "PocketBase and the Go backend own the local source of truth, with native and WebAssembly components for mail processing."
+    ],
+    [
+      "Install from releases",
+      "Versioned desktop installers are published through GitHub Releases and listed in Bazaar."
+    ]
+  ],
+  "connections": [
+    [
+      "IMAP",
+      "Go synchronizes mail through the desktop network bridge."
+    ],
+    [
+      "Electron IPC / local PocketBase",
+      "The interface accesses the local mail backend through desktop IPC."
+    ]
+  ],
+  "note": "The README documents password-based mail-account authentication. See the current release notes for sending and account-provider support.",
+  "accent": "#b1d6ed",
+  "icon": "email.svg",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "emails",
+  "repository": "https://github.com/jeethsuresh/emails",
+  "canonical": "https://jeethsuresh.github.io/emails/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "085e8c1c8fdbe7f0c4b3b94cdede7f9bd8b7d7eb",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool/apps/email",
+  "store_label": "View in Bazaar",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}

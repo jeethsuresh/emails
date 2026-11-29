@@ -1,0 +1,22 @@
+{
+  "name": "Email",
+  "slug": "emails",
+  "repository": "https://github.com/jeethsuresh/emails",
+  "canonical": "https://jeethsuresh.github.io/emails/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "085e8c1c8fdbe7f0c4b3b94cdede7f9bd8b7d7eb",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "IMAP",
+      "Go synchronizes mail through the desktop network bridge."
+    ],
+    [
+      "Electron IPC / local PocketBase",
+      "The interface accesses the local mail backend through desktop IPC."
+    ]
+  ]
+}

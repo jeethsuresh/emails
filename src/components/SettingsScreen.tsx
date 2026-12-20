@@ -206,6 +206,13 @@ export function SettingsScreen({
         )}
         <hr className="settings-divider" />
         <SyncLogsSection status={status} />
+        <hr className="settings-divider" />
+        <section>
+          <h2>Version</h2>
+          <p className="hint">
+            {import.meta.env.APP_VERSION} · Released <time dateTime={import.meta.env.RELEASE_DATE}>{import.meta.env.RELEASE_DATE}</time>
+          </p>
+        </section>
       </div>
     </div>
   );
